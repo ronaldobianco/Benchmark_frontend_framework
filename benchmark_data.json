@@ -1,0 +1,247 @@
+{
+  "metadata": {
+    "date": "2025-11-07",
+    "testPage": "3.100 Anomalies_Detail_New",
+    "testEnvironment": {
+      "os": "macOS 14.6.0",
+      "node": "v22.14.0",
+      "react": "18.2.0",
+      "typescript": "4.1.6"
+    }
+  },
+  "frameworks": {
+    "material_ui": {
+      "name": "Material UI",
+      "version": "5.14.9",
+      "bundle": {
+        "js_gzipped_kb": 178.93,
+        "css_gzipped_kb": 7.05,
+        "total_gzipped_kb": 185.98,
+        "js_uncompressed_kb": 377
+      },
+      "build": {
+        "time_seconds": 9.20,
+        "status": "success_with_warnings"
+      },
+      "code": {
+        "total_lines": 1928,
+        "component_count": 8,
+        "lines_per_component": 241
+      },
+      "dependencies": {
+        "direct_count": 14,
+        "node_modules_mb": 921,
+        "key_packages": [
+          "@mui/material",
+          "@mui/icons-material",
+          "@emotion/react",
+          "@emotion/styled"
+        ]
+      },
+      "styling": "Emotion CSS-in-JS",
+      "scores": {
+        "bundle_size": 2,
+        "build_speed": 4,
+        "code_efficiency": 4,
+        "dependencies": 3,
+        "maintainability": 7,
+        "figma_mcp": 6,
+        "developer_experience": 7,
+        "accessibility": 10,
+        "ecosystem": 10,
+        "production_ready": 10,
+        "total": 63
+      }
+    },
+    "hero_ui": {
+      "name": "Hero UI",
+      "version": "2.8.5",
+      "bundle": {
+        "js_gzipped_kb": 235.67,
+        "css_gzipped_kb": 30.09,
+        "total_gzipped_kb": 265.76,
+        "js_uncompressed_kb": 547
+      },
+      "build": {
+        "time_seconds": 6.47,
+        "status": "success"
+      },
+      "code": {
+        "total_lines": 1274,
+        "component_count": 8,
+        "lines_per_component": 159
+      },
+      "dependencies": {
+        "direct_count": 10,
+        "node_modules_mb": 674,
+        "key_packages": [
+          "@heroui/react",
+          "framer-motion",
+          "tailwind-merge"
+        ]
+      },
+      "styling": "Tailwind CSS",
+      "scores": {
+        "bundle_size": 1,
+        "build_speed": 6,
+        "code_efficiency": 6,
+        "dependencies": 6,
+        "maintainability": 8,
+        "figma_mcp": 9,
+        "developer_experience": 8,
+        "accessibility": 8,
+        "ecosystem": 6,
+        "production_ready": 8,
+        "total": 66
+      }
+    },
+    "shadcn_ui": {
+      "name": "Shadcn UI",
+      "version": "latest",
+      "bundle": {
+        "js_gzipped_kb": 50.15,
+        "css_gzipped_kb": 2.48,
+        "total_gzipped_kb": 52.63,
+        "js_uncompressed_kb": 159
+      },
+      "build": {
+        "time_seconds": 3.70,
+        "status": "success"
+      },
+      "code": {
+        "total_lines": 821,
+        "component_count": 8,
+        "lines_per_component": 103
+      },
+      "dependencies": {
+        "direct_count": 16,
+        "node_modules_mb": 525,
+        "key_packages": [
+          "@radix-ui/react-select",
+          "@radix-ui/react-tabs",
+          "lucide-react",
+          "class-variance-authority"
+        ]
+      },
+      "styling": "Tailwind CSS",
+      "scores": {
+        "bundle_size": 10,
+        "build_speed": 9,
+        "code_efficiency": 10,
+        "dependencies": 10,
+        "maintainability": 10,
+        "figma_mcp": 10,
+        "developer_experience": 10,
+        "accessibility": 10,
+        "ecosystem": 9,
+        "production_ready": 9,
+        "total": 97
+      }
+    },
+    "untitled_ui": {
+      "name": "Untitled UI",
+      "version": "latest",
+      "bundle": {
+        "js_gzipped_kb": 50.18,
+        "css_gzipped_kb": 4.12,
+        "total_gzipped_kb": 54.30,
+        "js_uncompressed_kb": 159
+      },
+      "build": {
+        "time_seconds": 3.58,
+        "status": "success"
+      },
+      "code": {
+        "total_lines": 821,
+        "component_count": 8,
+        "lines_per_component": 103
+      },
+      "dependencies": {
+        "direct_count": 10,
+        "node_modules_mb": 565,
+        "key_packages": [
+          "@untitledui/icons",
+          "react-aria-components",
+          "tailwind-merge"
+        ]
+      },
+      "styling": "Tailwind CSS",
+      "scores": {
+        "bundle_size": 9,
+        "build_speed": 10,
+        "code_efficiency": 10,
+        "dependencies": 9,
+        "maintainability": 10,
+        "figma_mcp": 10,
+        "developer_experience": 9,
+        "accessibility": 10,
+        "ecosystem": 5,
+        "production_ready": 8,
+        "total": 90
+      }
+    }
+  },
+  "comparison": {
+    "winners": {
+      "bundle_size": "shadcn_ui",
+      "build_speed": "untitled_ui",
+      "code_efficiency": "shadcn_ui",
+      "dependencies": "shadcn_ui",
+      "overall": "shadcn_ui"
+    },
+    "bundle_size_savings": {
+      "shadcn_vs_material": "71.7%",
+      "shadcn_vs_hero": "80.2%",
+      "untitled_vs_material": "70.8%",
+      "untitled_vs_hero": "79.6%"
+    },
+    "build_speed_improvement": {
+      "untitled_vs_material": "61.1%",
+      "shadcn_vs_material": "59.8%",
+      "untitled_vs_hero": "44.7%",
+      "shadcn_vs_hero": "42.8%"
+    },
+    "code_reduction": {
+      "shadcn_vs_material": "57.4%",
+      "untitled_vs_material": "57.4%",
+      "shadcn_vs_hero": "35.6%",
+      "untitled_vs_hero": "35.6%"
+    }
+  },
+  "recommendations": {
+    "primary": "shadcn_ui",
+    "alternative": "untitled_ui",
+    "reasoning": [
+      "72% smaller bundle size improves load times",
+      "2.5x faster builds improve developer productivity",
+      "57% less code reduces maintenance burden",
+      "Zero vendor lock-in with copy-paste approach",
+      "Seamless Figma MCP integration via Tailwind",
+      "Full source code control enables unlimited customization"
+    ],
+    "use_cases": {
+      "shadcn_ui": [
+        "Minimal bundle size required",
+        "Full component customization needed",
+        "Figma-to-code workflow",
+        "Modern Tailwind-based stack"
+      ],
+      "untitled_ui": [
+        "Accessibility is top priority",
+        "WCAG 2.1 AAA compliance required",
+        "React Aria primitives preferred"
+      ],
+      "hero_ui": [
+        "Beautiful animations required",
+        "Framer Motion integration needed",
+        "Bundle size not critical"
+      ],
+      "material_ui": [
+        "Enterprise project with LTS needs",
+        "Comprehensive component library required",
+        "Large community support needed"
+      ]
+    }
+  }
+}
+
